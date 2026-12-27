@@ -1,0 +1,26 @@
+# Private configuration and generated outputs
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+*.db
+*.sqlite*
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+*.log
+embedding_checkpoint.json
+historical_tickets_embedded.json
+historical_tickets_classified.json
+historical_tickets_cleaned.json
+historical_tickets_updated.json
+evaluation_inputs.json
+evaluation_tickets.json
+retrieval_evaluation_results.json
+latest_analysis.json
+codepart/data/

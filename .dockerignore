@@ -1,0 +1,16 @@
+.git
+.github
+**/.env
+**/.env.*
+**/kaggle.json
+**/node_modules
+**/dist
+**/__pycache__
+**/.venv
+**/venv
+**/*.db
+**/*.sqlite*
+**/*.log
+**/embedding_checkpoint.json
+**/historical_tickets_embedded.json
+**/data
